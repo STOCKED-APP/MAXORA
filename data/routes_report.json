@@ -60,11 +60,11 @@
 {
 "id": "tefia",
 "km": 44.9,
-"gain": 539,
-"max_grade": 11.7,
+"gain": 576,
+"max_grade": 12.0,
 "ele": [
 25,
-388
+387
 ],
 "snap": [
 20,
