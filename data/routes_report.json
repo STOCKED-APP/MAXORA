@@ -2,7 +2,7 @@
 {
 "id": "norte",
 "km": 52.9,
-"gain": 326,
+"gain": 331,
 "max_grade": 4.7,
 "ele": [
 6,
@@ -92,8 +92,8 @@
 },
 {
 "id": "corralejo-paseo",
-"km": 13.7,
-"gain": 27,
+"km": 13.3,
+"gain": 26,
 "max_grade": 1.6,
 "ele": [
 0,
@@ -228,12 +228,12 @@
 },
 {
 "id": "pista-norte",
-"km": 23.7,
-"gain": 32,
+"km": 23.6,
+"gain": 42,
 "max_grade": 1.8,
 "ele": [
 2,
-19
+18
 ],
 "snap": [
 10,
@@ -262,12 +262,12 @@
 },
 {
 "id": "bayuyo",
-"km": 8.9,
-"gain": 247,
+"km": 7.7,
+"gain": 249,
 "max_grade": 24.8,
 "ele": [
 13,
-264
+265
 ],
 "snap": [
 10,
